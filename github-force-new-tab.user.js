@@ -1,15 +1,15 @@
 // ==UserScript==
 // @name         GitHub 链接强制新标签
-// @namespace    https://github.com/rongluozhi/github-open-in-new-tab
+// @namespace    https://github.com/xiaomai-miaomiao/github-open-in-new-tab
 // @version      1.0.0
 // @description  让 GitHub 站内链接默认在新标签页打开，避免原地刷新导致丢失当前页面
-// @author       rongluozhi
+// @author       xiaomai-miaomiao
 // @match        https://github.com/*
 // @run-at       document-idle
 // @grant        none
 // @license      MIT
-// @updateURL    https://raw.githubusercontent.com/rongluozhi/github-open-in-new-tab/main/github-force-new-tab.user.js
-// @downloadURL  https://raw.githubusercontent.com/rongluozhi/github-open-in-new-tab/main/github-force-new-tab.user.js
+// @updateURL    https://raw.githubusercontent.com/xiaomai-miaomiao/github-open-in-new-tab/main/github-force-new-tab.user.js
+// @downloadURL  https://raw.githubusercontent.com/xiaomai-miaomiao/github-open-in-new-tab/main/github-force-new-tab.user.js
 // ==/UserScript==
 
 (function () {
